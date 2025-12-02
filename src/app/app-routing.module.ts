@@ -4,16 +4,13 @@ import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
 const routes: Routes = [
   {
     path: '',
-    redirectTo: 'home',
+    redirectTo: 'registro',
     pathMatch: 'full'
   },
   {
     path: 'registro',
     loadChildren: () =>
-      import('./registro/registro.module').then(
-        (m) => m.RegistroPageModule
-      )
-
+      import('./registro/registro.module').then(m => m.RegistroPageModule)
   }
 ];
 
@@ -23,4 +20,4 @@ const routes: Routes = [
   ],
   exports: [RouterModule]
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}
